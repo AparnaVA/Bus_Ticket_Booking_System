@@ -80,7 +80,7 @@ Project status: Payment integration is not included. The booking flow is impleme
     PENDING_PAYMENT	            |       Booking is awaiting payment
     PARTIALLY_CANCELLED	    |       Some seats have been cancelled
     CANCELLED	            |       All seats in the booking have been cancelled
-    EXPIRED	                |       Booking/seat hold expired before payment
+    EXPIRED	                    |       Booking/seat hold expired before payment
     CONFIRMED	            |       Reserved for a future payment-enabled version
 
 
