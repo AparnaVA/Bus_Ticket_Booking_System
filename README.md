@@ -36,8 +36,8 @@ Project status: Payment integration is not included. The booking flow is impleme
 - Partial cancellation is supported for multi-seat bookings
 
 ### Technology Stack
-    Layer	            |               Technology
-    Backend	            |               Java, Spring Boot
+    Layer	                    |               Technology
+    Backend	                    |               Java, Spring Boot
     Security	        |               Spring Security, JWT
     Persistence	        |               Spring Data JPA, Hibernate
     Database	        |               MySQL
