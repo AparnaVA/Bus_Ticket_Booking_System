@@ -36,8 +36,8 @@ Project status: Payment integration is not included. The booking flow is impleme
 - Partial cancellation is supported for multi-seat bookings
 
 ### Technology Stack
-    Layer	            |               Technology
-    Backend	            |               Java, Spring Boot
+    Layer	                |               Technology
+    Backend	                |               Java, Spring Boot
     Security	        |               Spring Security, JWT
     Persistence	        |               Spring Data JPA, Hibernate
     Database	        |               MySQL
@@ -76,11 +76,11 @@ Project status: Payment integration is not included. The booking flow is impleme
 
 ### Booking Status
 
-    Status	                |       Meaning
-    PENDING_PAYMENT	        |       Booking is awaiting payment
+    Status	                    |       Meaning
+    PENDING_PAYMENT	            |       Booking is awaiting payment
     PARTIALLY_CANCELLED	    |       Some seats have been cancelled
     CANCELLED	            |       All seats in the booking have been cancelled
-    EXPIRED	                |       Booking/seat hold expired before payment
+    EXPIRED	                    |       Booking/seat hold expired before payment
     CONFIRMED	            |       Reserved for a future payment-enabled version
 
 
@@ -88,8 +88,8 @@ Project status: Payment integration is not included. The booking flow is impleme
 
 ### Status	Meaning
     AVAILABLE	            |           Seat can be selected
-    HELD	                |           Seat is temporarily held
-    BOOKED	                |           Seat belongs to an active booking
+    HELD	                    |           Seat is temporarily held
+    BOOKED	                    |           Seat belongs to an active booking
     CANCELLED	            |           Seat cancellation is recorded; seat is released for availability
 
 
