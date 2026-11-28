@@ -88,8 +88,8 @@ Project status: Payment integration is not included. The booking flow is impleme
 
 ### Status	Meaning
     AVAILABLE	            |           Seat can be selected
-    HELD	                |           Seat is temporarily held
-    BOOKED	                |           Seat belongs to an active booking
+    HELD	                    |           Seat is temporarily held
+    BOOKED	                    |           Seat belongs to an active booking
     CANCELLED	            |           Seat cancellation is recorded; seat is released for availability
 
 
