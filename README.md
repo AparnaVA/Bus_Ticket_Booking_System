@@ -76,8 +76,8 @@ Project status: Payment integration is not included. The booking flow is impleme
 
 ### Booking Status
 
-    Status	                |       Meaning
-    PENDING_PAYMENT	        |       Booking is awaiting payment
+    Status	                    |       Meaning
+    PENDING_PAYMENT	            |       Booking is awaiting payment
     PARTIALLY_CANCELLED	    |       Some seats have been cancelled
     CANCELLED	            |       All seats in the booking have been cancelled
     EXPIRED	                |       Booking/seat hold expired before payment
